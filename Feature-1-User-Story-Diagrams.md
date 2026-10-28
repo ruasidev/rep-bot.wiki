@@ -20,7 +20,7 @@ https://github.com/ruasidev/rep-bot/issues/12
 ### \#13 – As a moderator, I want to see whether a member’s reputation is trending down, so I can spot problems before they get worse
 
 https://github.com/ruasidev/rep-bot/issues/13
-<img width="1316" height="872" alt="cs321-f1-us13-storyboard" src="https://github.com/user-attachments/assets/8e9d6ac7-888b-48fc-8e94-49213f592b4d" />
+<img width="1316" height="772" alt="cs321-f1-us13-storyboard" src="https://github.com/user-attachments/assets/8e9d6ac7-888b-48fc-8e94-49213f592b4d" />
 
 ## Ryan Jenkins
 ### \#14 – As a server member, I want to see whether a user's reputation is improving or not, so I can better understand their behavior instead of relying only on overall ratings

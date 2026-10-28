@@ -8,7 +8,7 @@ https://github.com/ruasidev/rep-bot/issues/6
 ### \#11 – As a server admin, I want to compare moderator candidates' reputations, so I can choose a respectful moderator
 
 https://github.com/ruasidev/rep-bot/issues/11
-*needs storyboard*
+## *needs storyboard!*
 
 ## Brian Schroeder
 ### \#12 – As a server member, I want to know if someone I’m arguing or speaking with is usually toxic, so I can decide whether it’s worth replying to them
@@ -26,4 +26,4 @@ https://github.com/ruasidev/rep-bot/issues/13
 ## Ryan Jenkins
 ### \#14 – As a server member, I want to see whether a user's reputation is improving or not, so I can better understand their behavior instead of relying only on overall ratings
 https://github.com/ruasidev/rep-bot/issues/14
-*needs storyboard*
+## *needs storyboard!*

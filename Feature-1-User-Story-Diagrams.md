@@ -1,4 +1,5 @@
 ## Loren Pierce
+## (Consolidated Storyboard)
 ### \#6 – As a new server member, I want to check someone’s reputation before I DM them, so I can avoid toxic people
 
 https://github.com/ruasidev/rep-bot/issues/6

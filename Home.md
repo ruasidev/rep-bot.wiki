@@ -56,3 +56,16 @@ flowchart LR
 - **Include:** Send message always includes Analyze message sentiment
 - **Extend:** Receive warning extends Analyze message sentiment (only when the score is below the threshold). Remove flagged message extends Review flagged messages (only when a flag is wrong)
 - **Generalization:** Admin is a specialized Moderator, so admins can do everything moderators can
+
+## Sprint 1 Challenges
+- **No LLM yet.** Connecting the LLM API on top of the bot and database was too much for the first sprint, so we score messages with VADER, a word-based sentiment library, as a placeholder. It can't read sarcasm or slang, which is what the LLM will fix next sprint.
+- **Half stars in Discord.** Discord has no half-star emoji, so we made our own star images and the bot uploads them as emojis when it starts.
+- **Keeping ratings fair.** One rude message shouldn't destroy a good rating, so each message only moves the rating 5% toward that message's score.
+- **Testing private replies.** `/rep` replies are only visible to whoever ran it, so we added a `TESTING` setting in `.env` that makes replies public while testing.
+
+## Implementation Summary
+- `bot.py`: starts the bot, registers the `/rep` and `/ping` commands, builds the `/rep` embed, and passes messages on to be scored.
+- `reputation.py`: updates a user's rating from each message score, flags very negative messages, and calculates the rating and trend.
+- `analysis.py`: placeholder sentiment scoring with VADER.
+- `db.py`: SQLite tables and queries for ratings, message scores, and flagged messages.
+- `config.py`: settings loaded from `.env`.

@@ -1,0 +1,1 @@
+"Briefly discuss the technologies that you have used (language, platform, patterns, etc.)."

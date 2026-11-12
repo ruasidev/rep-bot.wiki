@@ -4,10 +4,10 @@ Each issue is assigned to one person with its own branch and PR. Requirements do
 | Component | Issue / PR | Assigned to | Design docs |
 |---|---|---|---|
 | Bot setup and `/rep` UI | #16, #22 / PR #25 | Loren | U1 - U4 |
-| SQLite persistence | #29 / PR #34 | Brian | P1 - P4 | 
+| SQLite persistence | #29 / PR #34 | Brian: 80% , Loren : 20%| P1 - P4 | 
 | Semantic analysis | #30 / PR #35 | Neha | S1 - S4 |
 | Reputation scoring | #32 / PR #36 | Dev | R1 - R4 | 
-| Trend calculation | #33 / PR #37 | Ryan | T1 - T4 | 
+| Trend calculation | #33 / PR #37 | Ryan : 80%, Brian : 20% | T1 - T4 | 
 
 ## Contribution
 

@@ -15,12 +15,12 @@
 
 **Design patterns**
 - **Layered architecture**
- - UI (`bot.py`) -> business logic (`reputation.py`, `analysis.py`) -> data (`db.py`)
+  - UI (`bot.py`) -> business logic (`reputation.py`, `analysis.py`) -> data (`db.py`)
 - **Observe patternr**
- - discord.py calls our event handlers (`on_message`, `on_ready`)
+  - discord.py calls our event handlers (`on_message`, `on_ready`)
 - **Command**
- - each slash command (`/rep`, `/ping`) is a registered command object
+  - each slash command (`/rep`, `/ping`) is a registered command object
 - **Table Data Gateway** 
- - all SQL lives in `db.py`
+  - all SQL lives in `db.py`
 - **Data Transfer Object** 
- - `UserStats` takes data from the database and brings it to the business logic
+  - `UserStats` takes data from the database and brings it to the business logic

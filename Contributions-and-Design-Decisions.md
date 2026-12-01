@@ -7,7 +7,12 @@ Each issue is assigned to one person with its own branch and PR. Requirements do
 | SQLite persistence | #29 / PR #34 | Brian: 80% , Loren : 20%| P1 - P4 | 
 | Semantic analysis | #30 / PR #35 | Neha | S1 - S4 |
 | Reputation scoring | #32 / PR #36 | Dev | R1 - R4 | 
-| Trend calculation | #33 / PR #37 | Ryan : 80%, Brian : 20% | T1 - T4 | 
+| Trend calculation | #33 / PR #37 | Ryan : 80%, Brian : 20% | T1 - T4 |
+| Mod alerts | #41 | Loren | |
+| Enforcement settings table | #42 | Neha | |
+| Choose warning level from reputation | #43 | Dev | | 
+| Warning replies | #44 | Brian | |
+| Enforcement setup steps | #45 | Ryan | |
 
 ## Contribution
 
@@ -18,6 +23,11 @@ Each issue is assigned to one person with its own branch and PR. Requirements do
 | Semantic analysis | Neha |
 | Reputation scoring | Dev |
 | Trend calculation | Ryan |
+| Mod alerts | Loren |
+| Enforcement settings table | Neha |
+| Choose warning level from reputation | Dev |
+| Warning replies | Brian | 
+| Enforcement setup steps | Ryan |
 
 ## Design decisions
 - Use three separate layers between `bot.py`, `reputation.py` + `analysis.py`, and `db.py`
@@ -43,6 +53,9 @@ Each issue is assigned to one person with its own branch and PR. Requirements do
 - Scoring is isolated to a single function `score_message()`
     - The LLM can easily replace this
     - Diagrams S2 and S3
+
+- A user is kicked from a server on their third firm warning without asking a mod
+    - Adds an aspect of automated moderation without the need for mod involvement
 
 ## Diagram review
 Each member's diagrams are checked against the code and approved by a different member.

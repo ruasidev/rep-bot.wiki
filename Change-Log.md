@@ -8,3 +8,8 @@
 | Custom half-star emojis | UI | Building `/rep`, Oct 29 (#22) | Star images are uploaded as application emojis at startup |
 | Private `/rep` replies plus a testing mode | UI | Oct 29 (#22) | Replies are ephemeral, and `TESTING=1` makes them public |
 | Settings moved into `config.py` | Architecture | Nov 11 to 12 (#29) | UI `bot.py`, logic `reputation.py` + `analysis.py`, data `db.py` |
+| Warnings depend on the sender's reputation: low-rated members get a firm warning and a mod alert, everyone else gets a nudge | Requirements | Nov 30, history-based enforcement (#41 to #45) | `enforcement.get_level()` compares the rating to the server's cutoff, and `actions.warn()` replaced `actions.respond()` (#44) |
+| Star cutoff and alert channel are saved per server instead of in `config.py` | Design | Nov 30 (#42) | New `guild_settings` table, and servers that haven't set it up use `DEFAULT_CUTOFF = 3.5` from `config.py` |
+| Admins set up enforcement with `/enforcement` and a form | UI | Nov 30 (#45) | Alert channel is a slash command option, the cutoff is typed into a form, and the command is admin-only by default |
+| Bot kicks a member on their 3rd firm warning without asking a mod | Requirements | Nov 30 (#41) | Uses the existing `actions.kick()`, and counts are kept in memory in `bot.py` so they reset when the bot restarts |
+| Make mod alerts short text messages with a link instead of an embed | UI | Nov 30 (#41) | Keeps `alerts.py` small, but mods have to click the link to read the message |

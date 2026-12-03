@@ -14,6 +14,7 @@ https://github.com/ruasidev/rep-bot/issues/11
 ## Brian Schroeder
 ### \#12 – As a server member, I want to know if someone I’m arguing or speaking with is usually toxic, so I can decide whether it’s worth replying to them
 
+https://github.com/ruasidev/rep-bot/issues/12
 <img width="1437" height="1013" alt="warren-storyboards drawio" src="https://github.com/user-attachments/assets/b9bf688c-01ca-4ef9-b7e6-8e8feb7ca700" />
 
 ## Dev Ajit

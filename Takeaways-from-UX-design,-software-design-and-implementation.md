@@ -1,5 +1,5 @@
 # Details on how UX design refined our product
-## Recognition over recall (familiar metal models)
+## Recognition over recall (familiar mental models)
 `/rep` turns the -1 to 1 sentiment score of people into a 1-5 star rating for the UI. 
 
 Justification: This is done because people already know about 5-star ratings and don't have to judge people's reputations on a decimal number between -1 and 1. Keeping the UI familiar to users reuses their mental model of ratings and helps keep rep-bot easy to use.
@@ -29,7 +29,7 @@ This changed our design in two ways. First, we planned to have an LLM read each 
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/c024606b-6268-448c-8ea6-0a8e63b46e4d" />
 <img width="1900" alt="image" src="https://github.com/user-attachments/assets/62debed0-3e76-4c7b-b15f-c8ecf01e5156" />
 
-Example 2: Treating every rule-breaker the same is unfair
+## Example 2: Treating every rule-breaker the same is unfair
 Most moderation bots react to a message the same way no matter who sent it, so someone who's usually friendly can get banned for one bad message. We wrote this down in our README on October 9 and compared it to how the legal system is less harsh on first-time offenders than on people with a record. Our elicitation also backed this up; for example players banned from the Helldivers 2 Discord complained about "No warning, No timeout, just deletus." PeakBot's moderation guide describes an "escalation ladder" where punishment depends on someone's history, and points out that "a ladder only works if you can see where someone already stands on it."
 
 Because of this, we built rep-bot's enforcement around reputation from the very beginning. Someone with a good rating gets a light warning, someone below the server's cutoff gets a firm warning, and moderators get an alert so a person can review. We didn't implement this (enforcement.py) until late November, about six weeks after we identified the problem.

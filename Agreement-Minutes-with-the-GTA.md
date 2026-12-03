@@ -4,7 +4,13 @@ The team and the GTA had a discussion on Nov 20 discussing what the next feature
 ### Issue covering this feature: [#3 History-based enforcement](https://github.com/ruasidev/rep-bot/issues/3)
 
 ### Changes needed
-- Include actions to retrieve users' reputation to compare against servers' cutoffs to determine the warning type to send to users
-- Save star cutoffs and alert channels per-server
-- Allow admins to set up enforcement with `/enforcement` that gives a form
-- Bot keeps track of how many firm warnings a poor-reputation user got and kicks that user when too low
+On Nov 20, we agreed with the GTA to:
+- Give the bot actions it can take on its own, like reacting, replying, timing out, and kicking ([#39](https://github.com/ruasidev/rep-bot/issues/39))
+- Use those actions to automate enforcement to some degree, as described in #3
+
+### Changes we made while building it (Nov 30)
+When we started implementing the feature on Nov 30, we realized the original plan needed a few changes. There are more details in the [Change Log](Change-Log).
+- How firm a warning is now depends on the sender's reputation compared to the server's cutoff ([#43](https://github.com/ruasidev/rep-bot/issues/43), [#44](https://github.com/ruasidev/rep-bot/issues/44))
+- Each server saves its own star cutoff and alert channel ([#42](https://github.com/ruasidev/rep-bot/issues/42))
+- Admins set everything up with `/enforcement`, which opens a form ([#45](https://github.com/ruasidev/rep-bot/issues/45))
+- The bot keeps count of firm warnings and kicks a member on their third one ([#41](https://github.com/ruasidev/rep-bot/issues/41))

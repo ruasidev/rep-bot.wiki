@@ -1,6 +1,6 @@
 **Language and platform**
-- **Python 3.12+** used for the enitre bot
-- **Discord** for the UI,, we use slash commands, embeds, private (ephemeral) replies, custom emojis
+- **Python 3.12+** used for the entire bot
+- **Discord** for the UI: slash commands, embeds, private (ephemeral) replies, custom emojis, reactions, and forms (modals)
 
 **Frameworks and libraries**
 - **discord.py 2.7.1** client-server framework, which receives Discord events and slash commands and sends our replies
@@ -15,11 +15,11 @@
 
 **Design patterns**
 - **Layered architecture**
-  - UI (`bot.py`) -> business logic (`reputation.py`, `analysis.py`) -> data (`db.py`)
-- **Observe patternr**
+  - UI (`bot.py`, `actions.py`, `alerts.py`, `settings_view.py`) -> business logic (`reputation.py`, `analysis.py`, `enforcement.py`) -> data (`db.py`)
+- **Observer pattern**
   - discord.py calls our event handlers (`on_message`, `on_ready`)
 - **Command**
-  - each slash command (`/rep`, `/ping`) is a registered command object
+  - each slash command (`/rep`, `/enforcement`, `/ping`) is a registered command object
 - **Table Data Gateway** 
   - all SQL lives in `db.py`
 - **Data Transfer Object** 

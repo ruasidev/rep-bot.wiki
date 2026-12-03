@@ -8,26 +8,12 @@ Each issue is assigned to one person with its own branch and PR. Requirements do
 | Semantic analysis | #30 / PR #35 | Neha | S1 - S4 |
 | Reputation scoring | #32 / PR #36 | Dev | R1 - R4 | 
 | Trend calculation | #33 / PR #37 | Ryan : 80%, Brian : 20% | T1 - T4 |
-| Mod alerts | #41 | Loren | |
-| Enforcement settings table | #42 | Neha | |
-| Choose warning level from reputation | #43 | Dev | | 
-| Warning replies | #44 | Brian | |
-| Enforcement setup steps | #45 | Ryan | |
-
-## Contribution
-
-| Component | Member |
-|---|---|
-| Bot setup and `/rep` UI | Loren |
-| SQLite persistence | Brian |
-| Semantic analysis | Neha |
-| Reputation scoring | Dev |
-| Trend calculation | Ryan |
-| Mod alerts | Loren |
-| Enforcement settings table | Neha |
-| Choose warning level from reputation | Dev |
-| Warning replies | Brian | 
-| Enforcement setup steps | Ryan |
+| Bot actions (react, reply, time out, kick) | #39 / PR #40 | Loren | A3 |
+| Mod alerts | #41 / PR #46 | Loren | A6, A8 |
+| Enforcement settings table | #42 / PR #49 | Neha | A2, A3, A7 |
+| Choose warning level from reputation | #43 / PR #50 | Dev | A6, A8 |
+| Warning replies | #44 / PR #47 | Brian | A3, A6 |
+| Enforcement setup steps | #45 / PR #48 | Ryan | A7 |
 
 ## Design decisions
 - Use three separate layers between `bot.py`, `reputation.py` + `analysis.py`, and `db.py`
@@ -56,6 +42,7 @@ Each issue is assigned to one person with its own branch and PR. Requirements do
 
 - A user is kicked from a server on their third firm warning without asking a mod
     - Adds an aspect of automated moderation without the need for mod involvement
+    - Diagrams A6 and A8
 
 ## Diagram review
 Each member's diagrams are checked against the code and approved by a different member.

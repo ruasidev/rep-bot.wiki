@@ -14,8 +14,7 @@ https://github.com/ruasidev/rep-bot/issues/11
 ## Brian Schroeder
 ### \#12 – As a server member, I want to know if someone I’m arguing or speaking with is usually toxic, so I can decide whether it’s worth replying to them
 
-https://github.com/ruasidev/rep-bot/issues/12
-<img width="1052" height="737" alt="cs321-f1-us12-storyboard" src="https://github.com/user-attachments/assets/9231fe2b-4180-434e-ad62-34b003e7e21e" />
+<img width="1437" height="1013" alt="warren-storyboards drawio" src="https://github.com/user-attachments/assets/b9bf688c-01ca-4ef9-b7e6-8e8feb7ca700" />
 
 ## Dev Ajit
 ### \#13 – As a moderator, I want to see whether a member’s reputation is trending down, so I can spot problems before they get worse

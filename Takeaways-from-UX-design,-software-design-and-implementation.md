@@ -3,6 +3,7 @@
 `/rep` turns the -1 to 1 sentiment score of people into a 1-5 star rating for the UI. 
 
 Justification: This is done because people already know about 5-star ratings and don't have to judge people's reputations on a decimal number between -1 and 1. Keeping the UI familiar to users reuses their mental model of ratings and helps keep rep-bot easy to use.
+
 <img width="770" height="504" alt="image" src="https://github.com/user-attachments/assets/029f4ff7-d9c3-41e3-8243-18153d0fa743" />
 
 ## Progressive disclosure
